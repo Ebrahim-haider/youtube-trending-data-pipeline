@@ -1,0 +1,13 @@
+.env
+.venv/
+# Ignore the massive Data files
+youtube_data/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+*.csv
+*.exe
+*.zip
+*.json
